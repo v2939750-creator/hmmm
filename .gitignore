@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vercel/
+.git/
+# Runtime uploads and SQLite journal files are private/runtime data.
+data/uploads/
+data/*.db-wal
+data/*.db-shm
